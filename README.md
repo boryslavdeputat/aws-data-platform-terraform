@@ -7,6 +7,10 @@
 
 Production-oriented **Terraform** modules for a multi-AZ AWS data platform: **Aurora PostgreSQL**, **MSK**, **ElastiCache Redis**, **OpenSearch**, networking hooks, and tagging standards.
 
+## 2027 update
+
+The same four services now sit under most AI workloads: vectors in OpenSearch or Aurora pgvector, features streaming through MSK into Redis, and inference endpoints that need tagging and cost discipline. The 2027 update maps the existing modules onto vector stores and a feature store pattern, adds GPU and ML landing zone guidance, and defines governance and cost controls for training data and inference. See [docs/2027-update.md](docs/2027-update.md).
+
 ## Modules
 
 | Module | Resource |
